@@ -1,0 +1,6 @@
+{
+  "name": "Quant-Velocity",
+  "description": "Professional trading terminal with live candlestick charting, market screener, community ideas, and order execution.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
